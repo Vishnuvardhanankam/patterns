@@ -1,4 +1,4 @@
-def pattern8(n):
+def pattern9(n):
     for i in range(n):
             for j in range(1,n-i):
                 print(" ",end="")
@@ -11,4 +11,4 @@ def pattern8(n):
         for j in range(2*(n-i)-1):
             print("*",end="")
         print()
-pattern8(4)
+pattern9(4)
