@@ -3,4 +3,4 @@ def pattern3(n):
         for j in range(1,i):
             print(j,end="")
         print()
-pattern2(7)
+pattern3(7)
