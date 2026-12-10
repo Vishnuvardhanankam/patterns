@@ -1,4 +1,4 @@
-def pattern2(n):
+def pattern11(n):
     k=1
     for i in range(1,n):
         if i%2==0:
@@ -9,4 +9,4 @@ def pattern2(n):
             print(k," ",end="")
             k=1-k
         print()
-pattern2(6)
+pattern11(6)
